@@ -3,10 +3,26 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout title="Tets">
-  <article class="prose">
-    <h1>It's an <span class="text-secondary">H1</span></h1>
-    <h2>It's an H2</h2>
-    <p>Lorem Ipsum ooo</p>
-    <div class="btn">Hello, world.</div>
-  </article>
+  <div class="hero min-h-screen">
+    <div class="hero-overlay bg-opacity-100"></div>
+    <div class="hero-content text-white text-center">
+      <div class="max-w-md">
+        <h1 class="mb-5 text-5xl font-title">
+          De l'idée au produit, <span class="text-secondary">efficacement.</span
+          >
+        </h1>
+        <p class="mb-5 text-2xl font-title">
+          BetaLab, un studio de développement de produits à <span
+            class="text-secondary">impact positif.</span
+          >
+        </p>
+        <a
+          class="btn btn-secondary font-title"
+          href="mailto:contact@betalab.fr"
+        >
+          contact@betalab.fr
+        </a>
+      </div>
+    </div>
+  </div>
 </Layout>
