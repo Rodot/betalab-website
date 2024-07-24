@@ -12,11 +12,14 @@
   "dependencies": {
     "@astrojs/check": "^0.8.2",
     "@astrojs/tailwind": "^5.1.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.0.21",
+    "@fontsource-variable/rubik": "^5.0.22",
     "astro": "^4.12.2",
     "tailwindcss": "^3.4.6",
     "typescript": "^5.5.4"
   },
   "devDependencies": {
+    "@tailwindcss/typography": "^0.5.13",
     "daisyui": "^4.12.10"
   }
 }
