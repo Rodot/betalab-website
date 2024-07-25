@@ -1,13 +1,18 @@
 export const translations = {
   en: {
+    url: "https://betalab.fr",
     "ui.contact-link": "mailto:contact@betalab.fr",
     "ui.contact-cta": "contact@betalab.fr",
+    "home.seo.title": "BetaLab.fr - From idea to product, efficiently.",
+    "home.seo.description":
+      "An agile design office for the development of your product, from prototype to industrialization. Web app, firmware, hardware, etc.",
+    "home.seo.image": "/favicon.png",
     "home.hero.title.start": "From idea to product,",
     "home.hero.title.end": "efficiently.",
     "home.hero.subtitle.start": "BetaLab, a product development studio with a",
     "home.hero.subtitle.end": "positive impact.",
     "home.projects.title.start": "Some",
-    "home.projects.title.end": "success stories",
+    "home.projects.title.end": "success stories.",
     "home.skills.title.start": "Our",
     "home.skills.title.end": "expertise.",
     "home.steps.title.start": "We",
@@ -28,15 +33,20 @@ export const translations = {
   },
   //////////////////////////////////////////////////////////////////////////////
   fr: {
+    url: "https://betalab.fr",
     "ui.contact-link": "mailto:contact@betalab.fr",
     "ui.contact-cta": "contact@betalab.fr",
+    "home.seo.title": "BetaLab.fr - De l'idée au produit, efficacement.",
+    "home.seo.description":
+      "Un bureau d'étude agile pour la conception de votre produit, du prototype à l'industrialisation. Web app, firmware, hardware, etc.",
+    "home.seo.image": "/favicon.png",
     "home.hero.title.start": "De l'idée au produit,",
     "home.hero.title.end": "efficacement.",
     "home.hero.subtitle.start":
       "BetaLab, un studio de développement de produits à",
     "home.hero.subtitle.end": "impact positif.",
     "home.projects.title.start": "Quelques",
-    "home.projects.title.end": "success stories",
+    "home.projects.title.end": "success stories.",
     "home.skills.title.start": "Nos",
     "home.skills.title.end": "expertises.",
     "home.steps.title.start": "Nous vous",
