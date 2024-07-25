@@ -1,0 +1,45 @@
+---
+import Image from "astro/components/Image.astro";
+import imageSalim from "../images/salim-abdous.jpg";
+import imageVincent from "../images/vincent-gallot.jpg";
+
+const testimonials = [
+  {
+    name: "Vincent Gallot",
+    title: "Fondateur GR.APP et Webqam",
+    text: "Travailler avec Aurélien s'est avéré très efficace pour accélérer notre arrivée sur le marché et commencer les tests de manière rapide. Sa méthode lean et les processus qu'il a instaurés ont facilité la priorisation et l'organisation de nos cycles d'itération de produit.",
+    image: imageVincent,
+  },
+  {
+    name: "Salim Abdous",
+    title: "Fondateur Visioshape",
+    text: "J'ai eu l'opportunité de collaborer avec Aurélien Rodot, qui a été le premier CTO de Visioshape. Une partie importante de notre processus actuel vient des préceptes du Lean Startup et de la méthode agile que j'ai eu la chance de découvrir grâce à Aurélien. Un accompagnement agile, pragmatique et efficace.",
+    image: imageSalim,
+  },
+];
+---
+
+<section class="py-16 bg-primary">
+  <div class="carousel lg:flex lg:justify-center">
+    {
+      testimonials.map((testimonial) => (
+        <div class="carousel-item">
+          <div class="bg-white p-6 mx-3 max-w-xs shadow-lg rounded-lg">
+            <div class="flex items-center mb-4">
+              <Image
+                src={testimonial.image}
+                alt={testimonial.name}
+                class="w-12 h-12 rounded-full mr-4"
+              />
+              <div>
+                <h3 class="text-title font-bold">{testimonial.name}</h3>
+                <p class="text-sm text-gray-600">{testimonial.title}</p>
+              </div>
+            </div>
+            <p class="text-gray-800">{testimonial.text}</p>
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>

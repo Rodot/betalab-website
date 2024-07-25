@@ -1,0 +1,52 @@
+---
+import { mdiEmoticonHappyOutline, mdiFastForward, mdiHandshake } from "@mdi/js";
+import Image from "astro/components/Image.astro";
+import imageGamebuino from "../images/gamebuino.jpg";
+
+const features = [
+  {
+    icon: mdiEmoticonHappyOutline,
+    title: "Satisfaction garantie",
+    description: "Livraison continue et pas de sur-engagement",
+  },
+  {
+    icon: mdiFastForward,
+    title: "Adaptation rapide",
+    description: "Changez de trajectoire grâce aux méthodes agile et lean",
+  },
+  {
+    icon: mdiHandshake,
+    title: "En toute transparence",
+    description: "Communiquez de partenaire à partenaire",
+  },
+];
+---
+
+<section class="container mx-auto px-4 pb-16">
+  <div class="flex flex-col md:flex-row items-center gap-8">
+    <div class="w-full md:w-1/2">
+      <Image
+        src={imageGamebuino}
+        alt="A description of my image."
+        class="w-full rounded-lg shadow-lg"
+      />
+    </div>
+    <div class="w-full md:w-1/2">
+      {
+        features.map((feature) => (
+          <div class="flex items-center gap-4 mb-6">
+            <div class="inline-block p-4">
+              <svg class="w-24 h-24 text-secondary" viewBox="0 0 24 24">
+                <path fill="currentColor" d={feature.icon} />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-title font-bold text-lg">{feature.title}</h3>
+              <p class="text-sm">{feature.description}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

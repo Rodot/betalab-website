@@ -1,6 +1,7 @@
 import daisyui from "daisyui";
 import typography from "@tailwindcss/typography";
 import { light } from "daisyui/src/theming/themes";
+import { colors } from "tailwindcss";
 
 /** @type {import('tailwindcss').Config} */
 export default {
@@ -8,6 +9,7 @@ export default {
   theme: {
     extend: {
       colors: {
+        ...colors,
         primary: "#0e1b28",
         secondary: "#f50057",
       },

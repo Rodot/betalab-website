@@ -1,0 +1,52 @@
+---
+import Image from "astro/components/Image.astro";
+import imageSrt5Cem from "../images/dessintey-srt5-certification-cem.jpg";
+---
+
+<section class="bg-primary text-white py-16 px-4 md:px-8 lg:px-16">
+  <div class="container mx-auto flex flex-col lg:flex-row items-center gap-8">
+    <div class="lg:w-1/2 rounded-lg shadow-lg overflow-hidden">
+      <Image src={imageSrt5Cem} alt="Dessintey SRT5 passing CEM tests" />
+      <div
+        class="w-full bg-secondary text-white px-4 py-4 inline-block font-title text-xl"
+      >
+        Nous prenons votre projet à cœur, <span class="text-primary"
+          >jusqu'au bout.</span
+        >
+      </div>
+    </div>
+    <div class="lg:w-1/2">
+      <h1 class="text-4xl font-title mb-8">
+        Nous vous <span class="text-secondary">accompagnons</span>
+      </h1>
+      <div class="space-y-6">
+        <div class="flex items-start items-center">
+          <span class="bg-secondary w-4 h-4 mr-4"></span>
+          <div>
+            <h2 class="text-2xl font-bold">Preuve de concept</h2>
+            <p class="text-gray-400">
+              Pour tester itérativement le marché, la faisabilité technique et
+              l'utilisabilité
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start items-center">
+          <span class="bg-secondary w-4 h-4 mr-4"></span>
+          <div>
+            <h2 class="text-2xl font-bold">Développement</h2>
+            <p class="text-gray-400">La conception de votre produit de A à Z</p>
+          </div>
+        </div>
+        <div class="flex items-start items-center">
+          <span class="bg-secondary w-4 h-4 mr-4"></span>
+          <div>
+            <h2 class="text-2xl font-bold">
+              Industrialisation et écoconception
+            </h2>
+            <p class="text-gray-400">À toutes les étapes du projet</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

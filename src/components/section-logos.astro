@@ -1,0 +1,63 @@
+---
+import Image from "astro/components/Image.astro";
+import logoDessintey from "../images/logo-dessintey.png";
+import logoGamebuino from "../images/logo-gamebuino.png";
+import logoVisioshape from "../images/logo-visioshape.png";
+import logoOptimiz from "../images/logo-optimiz.png";
+import logoScree from "../images/logo-scree.png";
+import logoGrapp from "../images/logo-grapp.png";
+
+const logos = [
+  { src: logoDessintey, alt: "Dessintey" },
+  { src: logoGamebuino, alt: "Gamebuino" },
+  { src: logoVisioshape, alt: "Visioshape" },
+  { src: logoOptimiz, alt: "Optimiz Network" },
+  { src: logoScree, alt: "Scree" },
+  { src: logoGrapp, alt: "GR APP" },
+];
+---
+
+<section class="w-full py-8 bg-gray-100">
+  <div class="container mx-auto">
+    <div
+      class="carousel carousel-center w-full space-x-4 p-4 bg-transparent rounded-box"
+    >
+      {
+        logos.map((logo) => (
+          <div class="carousel-item">
+            <Image
+              src={logo.src}
+              alt={logo.alt}
+              class="h-12 md:h-16 w-auto object-contain"
+            />
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 768px) {
+    .carousel {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+    .carousel-item {
+      scroll-snap-align: center;
+    }
+  }
+  @media (min-width: 769px) {
+    .carousel {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: nowrap;
+    }
+    .carousel-item {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+  }
+</style>

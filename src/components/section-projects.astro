@@ -1,0 +1,88 @@
+---
+import Image from "astro/components/Image.astro";
+import { mdiOpenInNew } from "@mdi/js";
+import imageGamebuino from "../images/project-gamebuino.jpg";
+import imageDessintey from "../images/project-dessintey.jpg";
+import imageScree from "../images/project-scree.jpg";
+import imageVisioshape from "../images/project-visioshape.jpg";
+import imageOptimizNetwork from "../images/project-optimiz-network.jpg";
+import imageGrapp from "../images/project-grapp.jpg";
+
+const stories = [
+  {
+    title: "Gamebuino",
+    description: "Une console de jeu open-source pour apprendre à programmer",
+    link: "#",
+    linkText: "Voir le pitch",
+    image: imageGamebuino,
+  },
+  {
+    title: "Dessintey",
+    description:
+      "Un dispositif médical de rééducation suite à un AVC ou trauma crânien",
+    link: "#",
+    linkText: "",
+    image: imageDessintey,
+  },
+  {
+    title: "Scree",
+    description: "Un jeu roguelike pour se défouler avec moteur custom en C++",
+    link: "#",
+    linkText: "Voir sur Steam",
+    image: imageScree,
+  },
+  {
+    title: "Visioshape",
+    description:
+      "Un nouveau process industriel de micro texturation laser robotisé",
+    link: "#",
+    linkText: "",
+    image: imageVisioshape,
+  },
+  {
+    title: "Optimiz Network",
+    description:
+      "Une plateforme IoT pour optimiser la consommation des bâtiments",
+    link: "#",
+    linkText: "",
+    image: imageOptimizNetwork,
+  },
+  {
+    title: "GR.APP",
+    description:
+      "Une web app de commande groupée pour gagner en pouvoir d'achat",
+    link: "#",
+    linkText: "",
+    image: imageGrapp,
+  },
+];
+---
+
+<section class="py-16 px-4 bg-grey-100 max-w-screen-lg mx-auto">
+  <h2 class="text-center mb-16 text-4xl font-title">
+    Quelques <span class="text-secondary">success stories.</span>
+  </h2>
+  <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+    {
+      stories.map((story) => (
+        <div class="bg-primary text-white p-4 rounded-lg shadow-lg">
+          <Image
+            src={story.image}
+            alt={story.title}
+            class="w-full h-40 object-cover rounded-lg mb-4"
+          />
+          <h3 class="text-title text-xl font-bold mb-2">{story.title}</h3>
+          <p class="mb-4">{story.description}</p>
+          {story.linkText && (
+            <a href={story.link} class="text-secondary flex items-center">
+              <span>{story.linkText}</span>
+              <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor">
+                <path d={mdiOpenInNew} />
+              </svg>
+            </a>
+          )}
+        </div>
+      ))
+    }
+  </div>
+</section>
