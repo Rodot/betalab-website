@@ -1,12 +1,20 @@
 ---
-import ButtonContact from "./button-contact-sm.astro";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import ButtonContactSm from "./button-contact-sm.astro";
+import ButtonHireSm from "./button-hire-sm.astro";
+var homeUrl = getRelativeLocaleUrl(Astro.currentLocale ?? "en", "/");
 ---
 
 <header
-  class="bg-primary text-white w-full fixed top-0 z-10 p-4 flex justify-between items-center shadow-lg"
+  class="bg-primary text-white w-full fixed top-0 z-10 p-4 gap-2 flex justify-between items-center shadow-lg flex-wrap"
 >
-  <a class="text-xl font-title" href="/">
-    Beta<span class="text-secondary">Lab.fr</span>
-  </a>
-  <ButtonContact />
+  <div class="flex flex-row justify-center">
+    <a class="text-xl font-title" href={homeUrl}>
+      Beta<span class="text-secondary">Lab.fr</span>
+    </a>
+  </div>
+  <div class="flex flex-row gap-2 flex-wrap justify-end grow">
+    <ButtonHireSm />
+    <ButtonContactSm />
+  </div>
 </header>

@@ -1,11 +1,11 @@
-import imageGamebuino from "../images/project-gamebuino.jpg";
-import imageDessintey from "../images/project-dessintey.jpg";
-import imageScree from "../images/project-scree.jpg";
-import imageVisioshape from "../images/project-visioshape.jpg";
-import imageOptimizNetwork from "../images/project-optimiz-network.jpg";
-import imageGrapp from "../images/project-grapp.jpg";
-import imageSalim from "../images/salim-abdous.jpg";
-import imageVincent from "../images/vincent-gallot.jpg";
+import imageGamebuino from "@/images/project-gamebuino.jpg";
+import imageDessintey from "@/images/project-dessintey.jpg";
+import imageScree from "@/images/project-scree.jpg";
+import imageVisioshape from "@/images/project-visioshape.jpg";
+import imageOptimizNetwork from "@/images/project-optimiz-network.jpg";
+import imageGrapp from "@/images/project-grapp.jpg";
+import imageSalim from "@/images/salim-abdous.jpg";
+import imageVincent from "@/images/vincent-gallot.jpg";
 
 import {
   mdiCodeBlockBraces,

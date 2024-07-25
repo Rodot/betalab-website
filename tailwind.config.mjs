@@ -30,6 +30,7 @@ export default {
             h2: {
               fontFamily: "Rubik Variable",
               fontWeight: "600",
+              color: "#f50057",
             },
             h3: {
               fontFamily: "Rubik Variable",

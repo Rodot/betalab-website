@@ -1,0 +1,10 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import { useTranslations } from "../i18n/utils";
+const t = useTranslations(Astro.currentLocale as "en");
+var url = getRelativeLocaleUrl(Astro.currentLocale ?? "en", "/hire");
+---
+
+<a class="btn btn-sm btn-secondary font-title uppercase" href={url}>
+  {t("ui.hire-cta")}
+</a>

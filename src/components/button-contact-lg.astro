@@ -3,6 +3,9 @@ import { useTranslations } from "../i18n/utils";
 const t = useTranslations(Astro.currentLocale as "en");
 ---
 
-<a class="btn btn-lg btn-secondary font-title" href={t("ui.contact-link")}>
+<a
+  class="btn btn-lg btn-secondary font-title uppercase"
+  href={t("ui.contact-link")}
+>
   {t("ui.contact-cta")}
 </a>

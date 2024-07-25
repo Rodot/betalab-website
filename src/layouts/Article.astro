@@ -1,0 +1,24 @@
+---
+import Header from "../components/header.astro";
+import SectionContact from "../components/section-contact.astro";
+import Layout from "./Layout.astro";
+const fm = Astro.props.frontmatter;
+---
+
+<Layout title={fm.title} description={fm.description}>
+  <Header />
+  <section class="bg-primary text-white font-title w-full px-6 py-12 mt-12">
+    <div class="max-w-screen-md mx-auto px-6">
+      <h1 class="text-4xl font-bold mb-6 text-secondary">
+        {fm.title}
+      </h1>
+      <p class="text-xl whitespace-pre-wrap">{fm.description}</p>
+    </div>
+  </section>
+  <section class="w-full bg-gray-100">
+    <article class="bg-white prose max-w-screen-md mx-auto py-12 px-6">
+      <slot />
+    </article>
+  </section>
+  <SectionContact />
+</Layout>
