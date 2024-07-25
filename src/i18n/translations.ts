@@ -1,4 +1,4 @@
-export const BASE_URL = "https://betalab-website.onrender.com/";
+export const BASE_URL = "https://betalab.fr/";
 
 export const translations = {
   en: {
