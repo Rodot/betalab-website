@@ -1,6 +1,7 @@
 ---
-import { useTranslations } from "../i18n/utils";
+import { useTranslations, useTranslationsList } from "../i18n/utils";
 const t = useTranslations(Astro.currentLocale as "en");
+const tl = useTranslationsList(Astro.currentLocale as "en");
 ---
 
 <section class="bg-gray-100 w-full">
@@ -14,7 +15,7 @@ const t = useTranslations(Astro.currentLocale as "en");
     class="px-6 pb-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-screen-lg mx-auto"
   >
     {
-      t("home.skills.list").map((feature) => (
+      tl("home.skills.list")?.map((feature) => (
         <div class="card bg-white p-6 rounded-lg shadow-md flex flex-col items-center">
           <div class="inline-block">
             <svg class="w-24 h-24 text-secondary" viewBox="0 0 24 24">
@@ -22,7 +23,7 @@ const t = useTranslations(Astro.currentLocale as "en");
             </svg>
           </div>
           <h2 class="text-2xl mb-2 font-title">{feature.title}</h2>
-          <p class="text-center">{feature.description}</p>
+          <p class="text-center">{feature.subtitle}</p>
         </div>
       ))
     }

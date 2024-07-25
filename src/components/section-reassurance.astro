@@ -1,8 +1,8 @@
 ---
-import { useTranslations } from "../i18n/utils";
-const t = useTranslations(Astro.currentLocale as "en");
+import { useTranslationsList } from "../i18n/utils";
 import Image from "astro/components/Image.astro";
 import imageGamebuino from "../images/gamebuino.jpg";
+const tl = useTranslationsList(Astro.currentLocale as "en");
 ---
 
 <section class="mx-auto px-4 pb-16 w-full">
@@ -16,7 +16,7 @@ import imageGamebuino from "../images/gamebuino.jpg";
     </div>
     <div class="w-full md:w-1/2">
       {
-        t("home.reassurance.list").map((feature) => (
+        tl("home.reassurance.list")?.map((feature) => (
           <div class="flex items-center">
             <div class="inline-block p-4">
               <svg class="w-24 h-24 text-secondary" viewBox="0 0 24 24">
@@ -25,7 +25,7 @@ import imageGamebuino from "../images/gamebuino.jpg";
             </div>
             <div>
               <h3 class="text-title font-bold text-lg">{feature.title}</h3>
-              <p class="text-sm">{feature.description}</p>
+              <p class="text-sm">{feature.subtitle}</p>
             </div>
           </div>
         ))

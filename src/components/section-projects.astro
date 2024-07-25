@@ -1,8 +1,9 @@
 ---
 import Image from "astro/components/Image.astro";
 import { mdiOpenInNew } from "@mdi/js";
-import { useTranslations } from "../i18n/utils";
+import { useTranslations, useTranslationsList } from "../i18n/utils";
 const t = useTranslations(Astro.currentLocale as "en");
+const tl = useTranslationsList(Astro.currentLocale as "en");
 ---
 
 <section class="py-16 px-4 bg-grey-100 max-w-screen-lg mx-auto w-full">
@@ -12,15 +13,15 @@ const t = useTranslations(Astro.currentLocale as "en");
   </h2>
   <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
     {
-      t("home.projects").map((story) => (
+      tl("home.projects.list")?.map((story) => (
         <div class="bg-primary text-white p-4 rounded-lg shadow-lg">
           <Image
-            src={story.image}
+            src={story.image!}
             alt={story.title}
             class="w-full h-40 object-cover rounded-lg mb-4"
           />
           <h3 class="text-title text-xl font-bold mb-2">{story.title}</h3>
-          <p class="mb-4">{story.description}</p>
+          <p class="mb-4">{story.subtitle}</p>
           {story.linkText && (
             <a
               href={story.link}
