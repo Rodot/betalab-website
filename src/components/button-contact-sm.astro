@@ -1,3 +1,8 @@
-<a class="btn btn-sm btn-secondary font-title" href="mailto:contact@betalab.fr">
-  contact@betalab.fr
+---
+import { useTranslations } from "../i18n/utils";
+const t = useTranslations(Astro.currentLocale as any);
+---
+
+<a class="btn btn-sm btn-secondary font-title" href={t("ui.contact-link")}>
+  {t("ui.contact-cta")}
 </a>

@@ -1,22 +1,8 @@
 ---
 import Image from "astro/components/Image.astro";
 import imageSrt5Cem from "../images/dessintey-srt5-certification-cem.jpg";
-
-const sections = [
-  {
-    title: "Preuve de concept",
-    description:
-      "Pour tester itérativement le marché, la faisabilité technique et l'utilisabilité",
-  },
-  {
-    title: "Développement",
-    description: "La conception de votre produit de A à Z",
-  },
-  {
-    title: "Industrialisation et écoconception",
-    description: "À toutes les étapes du projet",
-  },
-];
+import { useTranslations } from "../i18n/utils";
+const t = useTranslations(Astro.currentLocale as "en");
 ---
 
 <section class="bg-primary text-white py-16 px-4 md:px-8 lg:px-16 w-full">
@@ -26,23 +12,27 @@ const sections = [
       <div
         class="w-full bg-secondary text-white px-4 py-4 inline-block font-title text-xl"
       >
-        Nous prenons votre projet à cœur, <span class="text-primary"
-          >jusqu'au bout.</span
-        >
+        {t("home.steps.subtitle.start")}
+        <span class="text-primary">
+          {t("home.steps.subtitle.end")}
+        </span>
       </div>
     </div>
     <div class="lg:w-1/2">
       <h1 class="text-4xl font-title mb-8">
-        Nous vous <span class="text-secondary">accompagnons</span>
+        {t("home.steps.title.start")}
+        <span class="text-secondary">
+          {t("home.steps.title.end")}
+        </span>
       </h1>
       <div class="space-y-6">
         {
-          sections.map((section) => (
+          t("home.steps.list").map((step) => (
             <div class="flex items-start items-center">
               <span class="bg-secondary w-4 h-4 mr-4 shrink-0" />
               <div>
-                <h2 class="text-2xl font-bold">{section.title}</h2>
-                <p class="text-gray-400">{section.description}</p>
+                <h2 class="text-2xl font-bold">{step.title}</h2>
+                <p class="text-gray-400">{step.description}</p>
               </div>
             </div>
           ))

@@ -1,15 +1,23 @@
 ---
 import ButtonContact from "./button-contact-lg.astro";
+import { useTranslations } from "../i18n/utils";
+const t = useTranslations(Astro.currentLocale as "en");
 ---
 
 <section
   class="bg-primary text-white py-16 px-6 flex flex-col items-center w-full"
 >
   <h2 class="text-4xl font-title mb-6">
-    Une <span class="text-secondary">question ?</span>
+    {t("home.contact.title.start")}
+    <span class="text-secondary">
+      {t("home.contact.title.end")}
+    </span>
   </h2>
   <p class="text-xl font-title mb-16">
-    Nous avons hâte d'en savoir plus sur votre projet !
+    {t("home.contact.subtitle.start")}
+    <span class="text-secondary">
+      {t("home.contact.subtitle.end")}
+    </span>
   </p>
   <ButtonContact />
 </section>

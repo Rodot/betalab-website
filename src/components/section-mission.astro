@@ -1,16 +1,17 @@
 ---
-
+import { useTranslations } from "../i18n/utils";
+const t = useTranslations(Astro.currentLocale as "en");
 ---
 
 <section class="py-16 px-4 w-full">
   <div class="text-center">
     <h2 class="text-4xl font-title mb-4">
-      Notre <span class="text-secondary">mission</span>
+      {t("home.mission.title.start")}
+      <span class="text-secondary">{t("home.mission.title.end")}</span>
     </h2>
     <p class="text-xl font-title">
-      Créer des produits durables à impact positif, <span class="text-secondary"
-        >efficacement.</span
-      >
+      {t("home.mission.subtitle.start")}
+      <span class="text-secondary">{t("home.mission.subtitle.end")}</span>
     </p>
   </div>
 </section>

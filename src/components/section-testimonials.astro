@@ -1,27 +1,15 @@
 ---
 import Image from "astro/components/Image.astro";
-import imageSalim from "../images/salim-abdous.jpg";
-import imageVincent from "../images/vincent-gallot.jpg";
-
-const testimonials = [
-  {
-    name: "Vincent Gallot",
-    title: "Fondateur GR.APP et Webqam",
-    text: "Travailler avec Aurélien s'est avéré très efficace pour accélérer notre arrivée sur le marché et commencer les tests de manière rapide. Sa méthode lean et les processus qu'il a instaurés ont facilité la priorisation et l'organisation de nos cycles d'itération de produit.",
-    image: imageVincent,
-  },
-  {
-    name: "Salim Abdous",
-    title: "Fondateur Visioshape",
-    text: "J'ai eu l'opportunité de collaborer avec Aurélien Rodot, qui a été le premier CTO de Visioshape. Une partie importante de notre processus actuel vient des préceptes du Lean Startup et de la méthode agile que j'ai eu la chance de découvrir grâce à Aurélien. Un accompagnement agile, pragmatique et efficace.",
-    image: imageSalim,
-  },
-];
+import { useTranslations } from "../i18n/utils";
+const t = useTranslations(Astro.currentLocale as "en");
 ---
 
 <section class="py-16 bg-primary w-full">
   <h2 class="text-4xl text-white font-title text-center mb-12">
-    Retours <span class="text-secondary">d'expérience.</span>
+    {t("home.testimonials.title.start")}
+    <span class="text-secondary">
+      {t("home.testimonials.title.end")}
+    </span>
   </h2>
   <div
     class="carousel
@@ -31,7 +19,7 @@ const testimonials = [
       w-full"
   >
     {
-      testimonials.map((testimonial) => (
+      t("home.testimonials.list").map((testimonial) => (
         <div class="carousel-item mx-2">
           <div class="bg-white p-6 max-w-xs shadow-lg rounded-lg">
             <div class="flex items-center mb-4">
