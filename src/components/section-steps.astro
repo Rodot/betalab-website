@@ -1,10 +1,26 @@
 ---
 import Image from "astro/components/Image.astro";
 import imageSrt5Cem from "../images/dessintey-srt5-certification-cem.jpg";
+
+const sections = [
+  {
+    title: "Preuve de concept",
+    description:
+      "Pour tester itérativement le marché, la faisabilité technique et l'utilisabilité",
+  },
+  {
+    title: "Développement",
+    description: "La conception de votre produit de A à Z",
+  },
+  {
+    title: "Industrialisation et écoconception",
+    description: "À toutes les étapes du projet",
+  },
+];
 ---
 
-<section class="bg-primary text-white py-16 px-4 md:px-8 lg:px-16">
-  <div class="container mx-auto flex flex-col lg:flex-row items-center gap-8">
+<section class="bg-primary text-white py-16 px-4 md:px-8 lg:px-16 w-full">
+  <div class="mx-auto flex flex-col lg:flex-row items-center gap-8">
     <div class="lg:w-1/2 rounded-lg shadow-lg overflow-hidden">
       <Image src={imageSrt5Cem} alt="Dessintey SRT5 passing CEM tests" />
       <div
@@ -20,32 +36,17 @@ import imageSrt5Cem from "../images/dessintey-srt5-certification-cem.jpg";
         Nous vous <span class="text-secondary">accompagnons</span>
       </h1>
       <div class="space-y-6">
-        <div class="flex items-start items-center">
-          <span class="bg-secondary w-4 h-4 mr-4"></span>
-          <div>
-            <h2 class="text-2xl font-bold">Preuve de concept</h2>
-            <p class="text-gray-400">
-              Pour tester itérativement le marché, la faisabilité technique et
-              l'utilisabilité
-            </p>
-          </div>
-        </div>
-        <div class="flex items-start items-center">
-          <span class="bg-secondary w-4 h-4 mr-4"></span>
-          <div>
-            <h2 class="text-2xl font-bold">Développement</h2>
-            <p class="text-gray-400">La conception de votre produit de A à Z</p>
-          </div>
-        </div>
-        <div class="flex items-start items-center">
-          <span class="bg-secondary w-4 h-4 mr-4"></span>
-          <div>
-            <h2 class="text-2xl font-bold">
-              Industrialisation et écoconception
-            </h2>
-            <p class="text-gray-400">À toutes les étapes du projet</p>
-          </div>
-        </div>
+        {
+          sections.map((section) => (
+            <div class="flex items-start items-center">
+              <span class="bg-secondary w-4 h-4 mr-4 shrink-0" />
+              <div>
+                <h2 class="text-2xl font-bold">{section.title}</h2>
+                <p class="text-gray-400">{section.description}</p>
+              </div>
+            </div>
+          ))
+        }
       </div>
     </div>
   </div>

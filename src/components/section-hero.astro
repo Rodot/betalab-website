@@ -1,20 +1,23 @@
 ---
-import ButtonContact from "./button-contact.astro";
+import { mdiChevronDown } from "@mdi/js";
+import ButtonContact from "./button-contact-lg.astro";
 ---
 
-<div class="hero min-h-screen">
-  <div class="hero-overlay bg-opacity-100"></div>
-  <div class="hero-content text-white text-center">
-    <div class="max-w-md">
-      <h1 class="mb-5 text-4xl font-title">
-        De l'idée au produit, <span class="text-secondary">efficacement.</span>
-      </h1>
-      <p class="mb-5 text-xl font-title">
-        BetaLab, un studio de développement de produits à <span
-          class="text-secondary">impact positif.</span
-        >
-      </p>
-      <ButtonContact />
-    </div>
+<section
+  class="min-h-screen w-full bg-primary text-white flex flex-col items-center justify-center px-6"
+>
+  <h1 class="mb-6 text-4xl font-title text-center">
+    De l'idée au produit, <span class="text-secondary">efficacement.</span>
+  </h1>
+  <p class="mb-12 text-xl font-title text-center">
+    BetaLab, un studio de développement de produits à <span
+      class="text-secondary">impact positif.</span
+    >
+  </p>
+  <ButtonContact />
+  <div class="inline-block absolute bottom-0">
+    <svg class="w-24 h-24 text-secondary" viewBox="0 0 24 24">
+      <path fill="currentColor" d={mdiChevronDown}></path>
+    </svg>
   </div>
-</div>
+</section>

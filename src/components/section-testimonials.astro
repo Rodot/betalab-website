@@ -19,12 +19,21 @@ const testimonials = [
 ];
 ---
 
-<section class="py-16 bg-primary">
-  <div class="carousel lg:flex lg:justify-center">
+<section class="py-16 bg-primary w-full">
+  <h2 class="text-4xl text-white font-title text-center mb-12">
+    Retours <span class="text-secondary">d'expérience.</span>
+  </h2>
+  <div
+    class="carousel
+      carousel-center
+      lg:flex
+      lg:justify-center
+      w-full"
+  >
     {
       testimonials.map((testimonial) => (
-        <div class="carousel-item">
-          <div class="bg-white p-6 mx-3 max-w-xs shadow-lg rounded-lg">
+        <div class="carousel-item mx-2">
+          <div class="bg-white p-6 max-w-xs shadow-lg rounded-lg">
             <div class="flex items-center mb-4">
               <Image
                 src={testimonial.image}
