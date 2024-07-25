@@ -1,12 +1,13 @@
+export const BASE_URL = "https://betalab-website.onrender.com/";
+
 export const translations = {
   en: {
-    url: "https://betalab.fr",
     "ui.contact-link": "mailto:contact@betalab.fr",
     "ui.contact-cta": "contact@betalab.fr",
     "home.seo.title": "BetaLab.fr - From idea to product, efficiently.",
     "home.seo.description":
       "An agile design office for the development of your product, from prototype to industrialization. Web app, firmware, hardware, etc.",
-    "home.seo.image": "/favicon.png",
+    "home.seo.image": BASE_URL + "favicon.png",
     "home.hero.title.start": "From idea to product,",
     "home.hero.title.end": "efficiently.",
     "home.hero.subtitle.start": "BetaLab, a product development studio with a",
@@ -33,13 +34,12 @@ export const translations = {
   },
   //////////////////////////////////////////////////////////////////////////////
   fr: {
-    url: "https://betalab.fr",
     "ui.contact-link": "mailto:contact@betalab.fr",
     "ui.contact-cta": "contact@betalab.fr",
     "home.seo.title": "BetaLab.fr - De l'idée au produit, efficacement.",
     "home.seo.description":
       "Un bureau d'étude agile pour la conception de votre produit, du prototype à l'industrialisation. Web app, firmware, hardware, etc.",
-    "home.seo.image": "/favicon.png",
+    "home.seo.image": BASE_URL + "favicon.png",
     "home.hero.title.start": "De l'idée au produit,",
     "home.hero.title.end": "efficacement.",
     "home.hero.subtitle.start":
