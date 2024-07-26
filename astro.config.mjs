@@ -23,4 +23,7 @@ export default defineConfig({
     defaultLocale: "fr",
     locales: ["fr", "en"],
   },
+  build: {
+    inlineStylesheets: "always",
+  },
 });
