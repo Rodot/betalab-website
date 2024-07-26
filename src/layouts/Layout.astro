@@ -7,9 +7,7 @@ interface Props {
 
 const { title, description, image } = Astro.props;
 import "@fontsource-variable/plus-jakarta-sans";
-import plusJakartaSans from "@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url";
 import "@fontsource-variable/rubik";
-import rubik from "@fontsource-variable/rubik/files/rubik-latin-wght-normal.woff2?url";
 import { BASE_URL } from "../i18n/translations";
 ---
 
@@ -20,8 +18,6 @@ import { BASE_URL } from "../i18n/translations";
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <link rel="preload" as="font" type="font/woff2" href={plusJakartaSans} />
-    <link rel="preload" as="font" type="font/woff2" href={rubik} />
 
     <title>{title}</title>
     <meta name="description" content={description} />
