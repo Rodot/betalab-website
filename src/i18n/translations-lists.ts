@@ -35,6 +35,8 @@ type TranslationList = {
   };
 };
 
+////////////////////////////////////////////////////////////////////////////////
+
 export const translationsLists: TranslationList = {
   en: {
     "home.projects.list": [
@@ -49,8 +51,6 @@ export const translationsLists: TranslationList = {
         title: "Dessintey",
         subtitle:
           "A medical rehabilitation device for stroke or head trauma recovery",
-        link: "#",
-        linkText: "",
         image: imageDessintey,
       },
       {
@@ -64,22 +64,16 @@ export const translationsLists: TranslationList = {
       {
         title: "Visioshape",
         subtitle: "A new industrial process for robotic laser micro-texturing",
-        link: "#",
-        linkText: "",
         image: imageVisioshape,
       },
       {
         title: "Optimiz Network",
         subtitle: "An IoT platform to optimize building consumption",
-        link: "#",
-        linkText: "",
         image: imageOptimizNetwork,
       },
       {
         title: "GR.APP",
         subtitle: "A web app for group orders to increase purchasing power",
-        link: "#",
-        linkText: "",
         image: imageGrapp,
       },
     ],
@@ -170,7 +164,7 @@ export const translationsLists: TranslationList = {
       {
         title: "Gamebuino",
         subtitle: "Une console de jeu open-source pour apprendre à programmer",
-        link: "#",
+        link: "https://www.youtube.com/watch?v=Lnf3ajd_GPc",
         linkText: "Voir le pitch",
         image: imageGamebuino,
       },
@@ -178,8 +172,6 @@ export const translationsLists: TranslationList = {
         title: "Dessintey",
         subtitle:
           "Un dispositif médical de rééducation suite à un AVC ou trauma crânien",
-        link: "#",
-        linkText: "",
         image: imageDessintey,
       },
       {
@@ -193,24 +185,18 @@ export const translationsLists: TranslationList = {
         title: "Visioshape",
         subtitle:
           "Un nouveau process industriel de micro texturation laser robotisé",
-        link: "#",
-        linkText: "",
         image: imageVisioshape,
       },
       {
         title: "Optimiz Network",
         subtitle:
           "Une plateforme IoT pour optimiser la consommation des bâtiments",
-        link: "#",
-        linkText: "",
         image: imageOptimizNetwork,
       },
       {
         title: "GR.APP",
         subtitle:
           "Une web app de commande groupée pour gagner en pouvoir d'achat",
-        link: "#",
-        linkText: "",
         image: imageGrapp,
       },
     ],
