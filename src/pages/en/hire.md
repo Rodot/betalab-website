@@ -1,6 +1,6 @@
 ---
 layout: "@/layouts/Article.astro"
-title: BetaLab is hiring
+title: BetaLab hiring freelancers
 description: |
   Do you want to make a positive impact by creating innovative products?
 

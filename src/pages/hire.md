@@ -1,6 +1,6 @@
 ---
 layout: "@/layouts/Article.astro"
-title: BetaLab recrute
+title: BetaLab recrute freelances
 description: |
   Vous voulez avoir un impact positif en créant des produits innovants ?
 
