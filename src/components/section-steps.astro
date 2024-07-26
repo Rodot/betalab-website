@@ -9,7 +9,11 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
 <section class="bg-primary text-white py-16 px-4 md:px-8 lg:px-16 w-full">
   <div class="mx-auto flex flex-col lg:flex-row items-center gap-8">
     <div class="lg:w-1/2 rounded-lg shadow-lg overflow-hidden">
-      <Image src={imageSrt5Cem} alt="Dessintey SRT5 passing CEM tests" />
+      <Image
+        width={768}
+        src={imageSrt5Cem}
+        alt="Dessintey SRT5 passing CEM tests"
+      />
       <div
         class="w-full bg-secondary text-white px-4 py-4 inline-block font-title text-xl"
       >

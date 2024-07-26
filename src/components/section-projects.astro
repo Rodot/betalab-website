@@ -16,6 +16,7 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
       tl("home.projects.list")?.map((story) => (
         <div class="bg-primary text-white p-4 rounded-lg shadow-lg">
           <Image
+            width={768}
             src={story.image!}
             alt={story.title}
             class="w-full h-40 object-cover rounded-lg mb-4"
