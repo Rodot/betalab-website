@@ -4,7 +4,7 @@ import { getRelativeLocaleUrl } from "astro:i18n";
 const currentPageUrl = Astro.url.pathname;
 const currentLocale = Astro.currentLocale;
 const targetLanguage = currentLocale === "en" ? "fr" : "en";
-const strippedUrl = currentPageUrl.replace(`/${currentLocale}`, "");
+const strippedUrl = currentPageUrl.replace(`/${currentLocale}/`, "");
 const targetLanguageUrl = getRelativeLocaleUrl(targetLanguage, strippedUrl);
 ---
 

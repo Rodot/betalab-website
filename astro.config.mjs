@@ -11,7 +11,7 @@ export default defineConfig({
     tailwind(),
     sitemap({
       i18n: {
-        defaultLocale: "en",
+        defaultLocale: "fr",
         locales: {
           en: "en-US",
           fr: "fr-FR",
@@ -20,10 +20,7 @@ export default defineConfig({
     }),
   ],
   i18n: {
-    defaultLocale: "en",
+    defaultLocale: "fr",
     locales: ["fr", "en"],
-    routing: {
-      prefixDefaultLocale: true,
-    },
   },
 });
