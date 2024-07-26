@@ -2,19 +2,21 @@
 import { getRelativeLocaleUrl } from "astro:i18n";
 import ButtonContactSm from "./button-contact-sm.astro";
 import ButtonHireSm from "./button-hire-sm.astro";
+import ButtonLanguage from "./button-language.astro";
 var homeUrl = getRelativeLocaleUrl(Astro.currentLocale ?? "en", "/");
 ---
 
 <header
-  class="bg-primary text-white w-full fixed top-0 z-10 p-4 gap-2 flex justify-between items-center shadow-lg flex-wrap"
+  class="bg-primary text-white w-full fixed top-0 z-10 pl-2 py-2 gap-2 flex justify-between items-center shadow-lg flex-wrap"
 >
   <div class="flex flex-row justify-center">
     <a class="text-xl font-title" href={homeUrl} hreflang={Astro.currentLocale}>
-      Beta<span class="text-secondary">Lab.fr</span>
+      Beta<span class="text-secondary">Lab.</span>
     </a>
   </div>
-  <div class="flex flex-row gap-2 flex-wrap justify-end grow">
+  <div class="flex flex-row flex-wrap justify-end grow">
     <ButtonHireSm />
     <ButtonContactSm />
+    <ButtonLanguage />
   </div>
 </header>
