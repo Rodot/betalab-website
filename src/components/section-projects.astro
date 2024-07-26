@@ -25,6 +25,7 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
           {story.linkText && (
             <a
               href={story.link}
+              hreflang={Astro.currentLocale}
               class="text-secondary flex items-center"
               target="_blank"
               rel="noopener noreferrer"
