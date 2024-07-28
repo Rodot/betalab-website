@@ -18,8 +18,9 @@ description: |
 
 ## 🎯 Compétences recherchées
 
-Voici
- un aperçu des compétences dont nous avons besoin pour l’instant. Si 
+### 🚨 Cherchons **Devs Unity** et **Game Designers** 👉 [en savoir plus](/en/hiring/game-dev-unity)
+
+Voici un aperçu des compétences dont nous avons besoin pour l’instant. Si 
 vous n’êtes pas dans la liste mais voulez contribuer, n’hésitez pas à 
 nous contacter.
 

@@ -16,10 +16,12 @@ description: |
 
 *Aurélien*
 
-## 🎯 Desired Skills
+## 🎯 Desired Skills 
+
+### 🚨 Hiring **Unity Devs** and **Game Designers** 👉 [learn more here](/en/hiring/game-dev-unity)
 
 Here
- is an overview of the skills we currently need. If you're not on the list but want to contribute, feel free to 
+ is an overview of the skills we need. If you're not on the list but want to contribute, feel free to 
 contact us.
 
 - **Mechanics**
