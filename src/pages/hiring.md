@@ -9,9 +9,9 @@ description: |
 
 ## 📝 Edito
 
-- J’ai été freelance, mais on est seul et on passe son temps à prospecter.
+- J’ai été freelance, mais on est seul·e et on passe son temps à prospecter.
 - J’ai lancé une startup, mais rester sur le même projet devient lassant.
-- J’ai rejoint des PME, mais on se retrouve cloisonné par la hiérarchie.
+- J’ai rejoint des PME, mais on se retrouve cloisonné·e par la hiérarchie.
 - C’est ainsi qu’est né BetaLab, avec pour ambition de trouver une nouvelle formule.
 
 *Aurélien*
@@ -37,20 +37,20 @@ nous contacter.
 ### BetaLab, ce n’est pas…
 
 - Un bureau d’étude qui suit un cahier des charges hors contexte
-- Une ESN/SSII qui loue des ingénieurs
+- Une ESN/SSII qui loue des ingénieur·e·s
 - Un cabinet de conseil qui fait des slides
 
 ### Mais c’est plutôt…
 
-- Un studio de développement de produit, qui va de la preuve de concept à l’industrialisation, en passant par le test utilisateur.
+- Un studio de développement de produit, qui va de la preuve de concept à l’industrialisation, en passant par le test utilisateur·rice.
 - Une petite équipe de haut niveau, polyvalente, qui a l’habitude de travailler à l’unisson.
-- Un partenaire avec qui travailler en collaboration étroite.
+- Un·e partenaire avec qui travailler en collaboration étroite.
 
 ## ✨ Pourquoi rejoindre BetaLab
 
 - **Apprendre** : des projets stimulants et variés : gaming, IoT, web app, low tech…
 - **S’épanouir** : avoir de l’impact et trouver du sens : médical, écologie, éducation…
-- **S’émanciper** : avoir la liberté d’agir et contribuer sans être coincé par la hiérarchie
+- **S’émanciper** : avoir la liberté d’agir et contribuer sans être coincé·e par la hiérarchie
 - **Grandir** : s’apporter mutuellement en travaillant dans une équipe de haut niveau
 - **S’éclater** : faire partie d’une équipe qui sait se marrer
 
@@ -65,7 +65,7 @@ nous contacter.
 
 ### Au plus près de la réalité
 
-- Itérer et tester, auprès des utilisateurs et du marché. Et ce en continu, pour se focaliser sur les problèmes qui comptent.
+- Itérer et tester, auprès des utilisateur·rice·s et du marché. Et ce en continu, pour se focaliser sur les problèmes qui comptent.
 
 ### Au plus simple
 
@@ -78,7 +78,7 @@ nous contacter.
 - **Humilité** : Savoir que tout le monde a quelque chose à nous apporter
 - **Transparence** : Agir et communiquer avec honnêteté et bienveillance
 - **Exigence** : Toujours chercher à s’améliorer, à être plus efficace
-- **Ouverture** : Rester curieux et oser questionner les évidences
+- **Ouverture** : Rester curieux·se et oser questionner les évidences
 - **Fun** : Prendre plaisir à créer des choses ensemble
 
 ## 📍 BetaLab à St-Etienne et au-delà
