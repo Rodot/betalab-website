@@ -86,3 +86,5 @@ BetaLab's HQ is in Saint-Etienne, but the team is nomadic in Europe: Lyon, Paris
 ## 🤙 Interested? Let's talk!
 
 ...and if you're not interested, we'd love to know why 🙂
+
+👉 [Hiring contact](https://cloud.betalab.fr/apps/forms/s/EkWN5D2HR7YM86G8MJkAkEQC)
