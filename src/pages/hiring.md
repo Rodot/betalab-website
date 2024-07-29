@@ -18,18 +18,19 @@ description: |
 
 ## 🎯 Compétences recherchées
 
-### 🚨 Cherchons **Devs Unity** et **Game Designers** 👉 [en savoir plus](/hiring/game-dev-unity)
-
-Voici un aperçu des compétences dont nous avons besoin pour l’instant. Si 
+Voici un aperçu des compétences dont nous avons besoin sur le court ou moyen terme. Si 
 vous n’êtes pas dans la liste mais voulez contribuer, n’hésitez pas à 
 nous contacter.
 
+- 🚨 **Urgent: Dev Unity** 👉 [Voir la mission](/hiring/game-dev-unity)
+- 🚨 **Urgent: Game Designer** 👉 [Voir la mission](/hiring/game-dev-unity)
 - **Mécanique**
 - **Électronique**
 - **Dev** : software, firmware, full-stack, PWA, flutter
 - **Ops** : infrastructure, devops, cicd
 - **Jeux vidéo** : Unity, Unreal, VR, graphiste 2D/3D, game design
 - **Science** : AI, data, vision
+- **Business development and operations**
 
 ## 🤔 BetaLab, un bureau d’étude ?
 

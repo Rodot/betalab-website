@@ -18,18 +18,18 @@ description: |
 
 ## 🎯 Desired Skills 
 
-### 🚨 Hiring **Unity Devs** and **Game Designers** 👉 [learn more here](/en/hiring/game-dev-unity)
+Here is an overview of the skills we need now or will need soon.
+If your skills are not on the list but want to contribute, feel free to contact us.
 
-Here
- is an overview of the skills we need. If you're not on the list but want to contribute, feel free to 
-contact us.
-
+- **🚨 Urgent: Unity dev** 👉 [See the mission](/en/hiring/game-dev-unity)
+- **🚨 Urgent: Game design** 👉 [See the mission](/en/hiring/game-dev-unity)
 - **Mechanics**
 - **Electronics**
 - **Dev**: software, firmware, full-stack, PWA, flutter
 - **Ops**: infrastructure, devops, cicd
 - **Video Games**: Unity, Unreal, VR, 2D/3D graphics, game design
 - **Science**: AI, data, vision
+- **Business development and operations**
 
 ## 🤔 BetaLab, a design office?
 
