@@ -85,4 +85,6 @@ Le QG de BetaLab est à Saint-Etienne, mais l’équipe est nomade en Europe : L
 
 ## 🤙 Ça vous parle ? Parlons-en !
 
+👉 [Contact recrutement](https://cloud.betalab.fr/apps/forms/s/eBJKqyyx2xfark48MYamodbz)
+
 …et si ça ne vous parle pas, on veut bien savoir pourquoi 🙂
