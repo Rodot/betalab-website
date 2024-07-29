@@ -2,8 +2,9 @@ export const BASE_URL = "https://betalab.fr/";
 
 export const translations = {
   en: {
-    "ui.contact-link": "mailto:contact@betalab.fr",
-    "ui.contact-cta": "contact@betalab.fr",
+    "ui.contact-link":
+      "https://cloud.betalab.fr/apps/forms/s/sBDeqcer6TdmNMzRNqt7B6gZ",
+    "ui.contact-cta": "Contact us",
     "ui.contact-cta-sm": "Contact",
     "ui.hire-cta": "We hire",
     "home.seo.title": "BetaLab.fr - From idea to product, efficiently.",
@@ -36,8 +37,9 @@ export const translations = {
   },
   //////////////////////////////////////////////////////////////////////////////
   fr: {
-    "ui.contact-link": "mailto:contact@betalab.fr",
-    "ui.contact-cta": "contact@betalab.fr",
+    "ui.contact-link":
+      "https://cloud.betalab.fr/apps/forms/s/sBDeqcer6TdmNMzRNqt7B6gZ",
+    "ui.contact-cta": "Contactez-nous",
     "ui.contact-cta-sm": "Contact",
     "ui.hire-cta": "On recrute",
     "home.seo.title": "BetaLab.fr - De l'idée au produit, efficacement.",
