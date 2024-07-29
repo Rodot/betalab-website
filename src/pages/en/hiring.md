@@ -73,11 +73,12 @@ contact us.
 
 ## 🔥 BetaLab's values
 
-- **Meaning**: Have a real positive impact – no bullshit or gadgets
-- **Humanity**: honesty, transparency, kindness, humility
-- **Exigency**: Always strive to improve and be more efficient
-- **Openness**: Stay curious and dare to question assumptions
-- **Fun**: Enjoy creating things together
+- **Purpose**: Making a real positive impact – no bullshit or gimmicks
+- **Humility**: Recognizing that everyone has something to contribute
+- **Transparency**: Acting and communicating with honesty and kindness
+- **Demanding Excellence**: Always striving to improve and be more efficient
+- **Openness**: Staying curious and daring to question the obvious
+- **Fun**: Enjoying creating things together
 
 ## 📍 BetaLab in St-Etienne and beyond
 

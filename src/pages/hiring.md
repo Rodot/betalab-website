@@ -74,7 +74,8 @@ nous contacter.
 ## 🔥 Les valeurs de BetaLab
 
 - **Sens** : Avoir un vrai impact positif – pas de bullshit ni de gadgets
-- **Humanité** : honnêteté, transparence, bienveillance, humilité
+- **Humilité** : Savoir que tout le monde a quelque chose à nous apporter
+- **Transparence** : Agir et communiquer avec honnêteté et bienveillance
 - **Exigence** : Toujours chercher à s’améliorer, à être plus efficace
 - **Ouverture** : Rester curieux et oser questionner les évidences
 - **Fun** : Prendre plaisir à créer des choses ensemble
