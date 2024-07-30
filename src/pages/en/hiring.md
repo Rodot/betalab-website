@@ -34,7 +34,7 @@ If your skills are not on the list but want to contribute, feel free to contact 
 ## ✅ Prerequisites
 
 - Fluent in French and/or English
-- At least 5 years of professional experience
+- At least 3 years of professional experience
 - Able to invoice as a freelancer
 - Based in Europe to meet in person from time to time
 

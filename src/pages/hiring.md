@@ -35,7 +35,7 @@ nous contacter.
 ## ✅ Prérequis
 
 - Parler couramment français et/ou anglais
-- Avoir au moins 5 ans d'expérience professionnelle
+- Avoir au moins 3 ans d'expérience professionnelle
 - Pouvoir facturer en tant que freelance
 - Être basé en Europe pour se rencontrer IRL de temps en temps
 
