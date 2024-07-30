@@ -23,7 +23,7 @@ vous n’êtes pas dans la liste mais voulez contribuer, n’hésitez pas à
 nous contacter.
 
 - 🚨 **Urgent: Dev Unity** 👉 [Voir la mission](/hiring/game-dev-unity)
-- 🚨 **Urgent: Game Designer** 👉 [Voir la mission](/hiring/game-dev-unity)
+- 🚨 **Urgent: Game Design** 👉 [Voir la mission](/hiring/game-dev-unity)
 - **Mécanique**
 - **Électronique**
 - **Dev** : software, firmware, full-stack, PWA, flutter
@@ -31,6 +31,13 @@ nous contacter.
 - **Jeux vidéo** : Unity, Unreal, VR, graphiste 2D/3D, game design
 - **Science** : AI, data, vision
 - **Business development and operations**
+
+## ✅ Prérequis
+
+- Parler couramment français et/ou anglais
+- Avoir au moins 5 ans d'expérience professionnelle
+- Pouvoir facturer en tant que freelance
+- Être basé en Europe pour se rencontrer IRL de temps en temps
 
 ## 🤔 BetaLab, un bureau d’étude ?
 
@@ -85,8 +92,13 @@ nous contacter.
 
 Le QG de BetaLab est à Saint-Etienne, mais l’équipe est nomade en Europe : Lyon, Paris, Bruxelles et plus si affinités.
 
+## ❓ FAQ
+
+- **Quels horaires ?** Flexibles, temps partiel ou temps plein en fonction des missions.
+- **Vous prenez des stagiaires ?** Non, nous ne sommes pas assez nombreux pour les encadrer.
+- **Je suis intéressé·e, que faire ?** Excellent, contactez-nous avec le lien ci-dessous :)
+
+
 ## 🤙 Ça vous parle ? Parlons-en !
 
 👉 [Contact recrutement](https://cloud.betalab.fr/apps/forms/s/EkWN5D2HR7YM86G8MJkAkEQC)
-
-…et si ça ne vous parle pas, on veut bien savoir pourquoi 🙂

@@ -31,6 +31,13 @@ If your skills are not on the list but want to contribute, feel free to contact 
 - **Science**: AI, data, vision
 - **Business development and operations**
 
+## ✅ Prerequisites
+
+- Fluent in French and/or English
+- At least 5 years of professional experience
+- Able to invoice as a freelancer
+- Based in Europe to meet in person from time to time
+
 ## 🤔 BetaLab, a design office?
 
 ### BetaLab is not...
@@ -84,8 +91,13 @@ If your skills are not on the list but want to contribute, feel free to contact 
 
 BetaLab's HQ is in Saint-Etienne, but the team is nomadic in Europe: Lyon, Paris, Brussels, and beyond if needed.
 
-## 🤙 Interested? Let's talk!
+## ❓ FAQ
 
-...and if you're not interested, we'd love to know why 🙂
+- **What are the working hours?** Flexible, part-time or full-time depending on the projects.
+- **Do you take interns?** No, we are not enough people to properly supervise interns.
+- **I'm interested, what's the next step?** Amazing! contact us using the link below :)
+
+
+## 🤙 Interested? Let's talk!
 
 👉 [Hiring contact](https://cloud.betalab.fr/apps/forms/s/EkWN5D2HR7YM86G8MJkAkEQC)
