@@ -6,7 +6,7 @@ const t = useTranslations(Astro.currentLocale as "en");
 const tl = useTranslationsList(Astro.currentLocale as "en");
 ---
 
-<section class="py-16 px-4 bg-grey-100 max-w-5xl mx-auto w-full">
+<section class="py-16 px-4 bg-gray-100 max-w-5xl mx-auto w-full">
   <h2 class="text-center mb-16 text-4xl font-title">
     {t("home.projects.title.start")}{" "}
     <span class="text-secondary">{t("home.projects.title.end")}</span>
@@ -21,7 +21,7 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
             alt={story.title}
             class="w-full h-40 object-cover rounded-lg mb-4"
           />
-          <h3 class="text-title text-xl font-bold mb-2">{story.title}</h3>
+          <h3 class="font-title text-xl font-bold mb-2">{story.title}</h3>
           <p class="mb-4">{story.subtitle}</p>
           {story.linkText && (
             <a
