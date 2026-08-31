@@ -14,8 +14,6 @@
 }
 
 @theme {
-  --color-primary: #0e1b28;
-  --color-secondary: #f50057;
   --font-title: "Rubik Variable", sans-serif;
   --font-sans: "Plus Jakarta Sans Variable", sans-serif;
 }
