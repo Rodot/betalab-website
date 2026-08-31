@@ -22,5 +22,9 @@
   },
   "devDependencies": {
     "daisyui": "^5.7.22"
+  },
+  "engines": {
+    "node": ">=22.12.0",
+    "npm": ">=10"
   }
 }
