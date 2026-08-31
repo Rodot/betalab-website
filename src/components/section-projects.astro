@@ -1,5 +1,5 @@
 ---
-import Image from "astro/components/Image.astro";
+import { Image } from "astro:assets";
 import { mdiOpenInNew } from "@mdi/js";
 import { useTranslations, useTranslationsList } from "../i18n/utils";
 const t = useTranslations(Astro.currentLocale as "en");
