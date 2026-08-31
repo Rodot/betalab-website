@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/typography";
+@plugin "daisyui" {
+  themes: light --default;
+}
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #0e1b28;
+  --color-secondary: #f50057;
+}
+
+@theme {
+  --color-primary: #0e1b28;
+  --color-secondary: #f50057;
+  --font-title: "Rubik Variable", sans-serif;
+  --font-sans: "Plus Jakarta Sans Variable", sans-serif;
+}
+
+@utility font-title {
+  font-family: var(--font-title);
+  font-weight: 600;
+}
+
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5 {
+  font-family: "Rubik Variable", sans-serif;
+  font-weight: 600;
+}
+.prose h2 {
+  color: #f50057;
+}

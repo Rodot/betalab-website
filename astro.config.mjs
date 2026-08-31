@@ -1,6 +1,6 @@
 import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
-import tailwind from "@astrojs/tailwind";
+import tailwindcss from "@tailwindcss/vite";
 
 import sitemap from "@astrojs/sitemap";
 import { BASE_URL } from "./src/i18n/translations";
@@ -10,7 +10,6 @@ export default defineConfig({
   site: BASE_URL,
   integrations: [
     mdx(),
-    tailwind(),
     sitemap({
       i18n: {
         defaultLocale: "fr",
@@ -24,6 +23,9 @@ export default defineConfig({
   i18n: {
     defaultLocale: "fr",
     locales: ["fr", "en"],
+  },
+  vite: {
+    plugins: [tailwindcss()],
   },
   build: {
     inlineStylesheets: "always",
