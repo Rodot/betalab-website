@@ -8,7 +8,9 @@
   name: "light";
   default: true;
   --color-primary: #0e1b28;
+  --color-primary-content: oklch(84.34% 0.0063 249.47);
   --color-secondary: #f50057;
+  --color-secondary-content: oklch(98.71% 0.0106 342.55);
 }
 
 @theme {
