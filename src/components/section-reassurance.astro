@@ -7,7 +7,7 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
 
 <section class="mx-auto px-4 pb-16 w-full">
   <div class="flex flex-col md:flex-row items-center justify-center gap-8">
-    <div class="w-full max-w-screen-md">
+    <div class="w-full max-w-3xl">
       <Image
         width={768}
         src={imageGamebuino}
@@ -15,7 +15,7 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
         class="w-full rounded-lg shadow-lg"
       />
     </div>
-    <div class="w-full max-w-screen-md">
+    <div class="w-full max-w-3xl">
       {
         tl("home.reassurance.list")?.map((feature) => (
           <div class="flex items-center">
