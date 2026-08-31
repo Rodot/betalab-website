@@ -1,7 +1,6 @@
 ---
 import { getRelativeLocaleUrl } from "astro:i18n";
 import ButtonContactSm from "./button-contact-sm.astro";
-import ButtonHireSm from "./button-hire-sm.astro";
 import ButtonLanguage from "./button-language.astro";
 var homeUrl = getRelativeLocaleUrl(Astro.currentLocale ?? "en", "/");
 ---
@@ -15,7 +14,6 @@ var homeUrl = getRelativeLocaleUrl(Astro.currentLocale ?? "en", "/");
     </a>
   </div>
   <div class="flex flex-row flex-wrap justify-end grow">
-    <ButtonHireSm />
     <ButtonContactSm />
     <ButtonLanguage />
   </div>
