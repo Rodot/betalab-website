@@ -4,8 +4,6 @@ import imageScree from "@/images/project-scree.jpg";
 import imageVisioshape from "@/images/project-visioshape.jpg";
 import imageOptimizNetwork from "@/images/project-optimiz-network.jpg";
 import imageGrapp from "@/images/project-grapp.jpg";
-import imageSalim from "@/images/salim-abdous.jpg";
-import imageVincent from "@/images/vincent-gallot.jpg";
 
 import {
   mdiCodeBlockBraces,
@@ -22,7 +20,6 @@ import {
 type TranslationListItem = {
   title: string;
   subtitle: string;
-  text: string;
   link: string;
   linkText: string;
   image: ImageMetadata;
@@ -139,20 +136,6 @@ export const translationsLists: TranslationList = {
         subtitle: "Partner-to-partner communication",
       },
     ],
-    "home.testimonials.list": [
-      {
-        title: "Vincent Gallot",
-        subtitle: "Founder of GR.APP and Webqam",
-        text: "Working with Aurélien was very effective in accelerating our market entry and starting tests quickly. His lean method and the processes he implemented facilitated the prioritization and organization of our product iteration cycles.",
-        image: imageVincent,
-      },
-      {
-        title: "Salim Abdous",
-        subtitle: "Founder of Visioshape",
-        text: "I had the opportunity to collaborate with Aurélien Rodot, who was the first CTO of Visioshape. A significant part of our current process comes from the Lean Startup principles and agile method that I had the chance to discover thanks to Aurélien. An agile, pragmatic, and efficient support.",
-        image: imageSalim,
-      },
-    ],
   },
   //////////////////////////////////////////////////////////////////////////////
   fr: {
@@ -256,20 +239,6 @@ export const translationsLists: TranslationList = {
         icon: mdiHandshake,
         title: "En toute transparence",
         subtitle: "Communiquez de partenaire à partenaire",
-      },
-    ],
-    "home.testimonials.list": [
-      {
-        title: "Vincent Gallot",
-        subtitle: "Fondateur GR.APP et Webqam",
-        text: "Travailler avec Aurélien s'est avéré très efficace pour accélérer notre arrivée sur le marché et commencer les tests de manière rapide. Sa méthode lean et les processus qu'il a instaurés ont facilité la priorisation et l'organisation de nos cycles d'itération de produit.",
-        image: imageVincent,
-      },
-      {
-        title: "Salim Abdous",
-        subtitle: "Fondateur Visioshape",
-        text: "J'ai eu l'opportunité de collaborer avec Aurélien Rodot, qui a été le premier CTO de Visioshape. Une partie importante de notre processus actuel vient des préceptes du Lean Startup et de la méthode agile que j'ai eu la chance de découvrir grâce à Aurélien. Un accompagnement agile, pragmatique et efficace.",
-        image: imageSalim,
       },
     ],
   },

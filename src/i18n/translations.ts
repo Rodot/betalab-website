@@ -26,8 +26,6 @@ export const translations = {
     "home.mission.subtitle.start":
       "Creating sustainable products with a positive impact,",
     "home.mission.subtitle.end": "efficiently.",
-    "home.testimonials.title.start": "Customer",
-    "home.testimonials.title.end": "feedback",
     "home.contact.title.start": "Have a",
     "home.contact.title.end": "question?",
     "home.contact.subtitle.start": "We are eager to learn more about",
@@ -60,8 +58,6 @@ export const translations = {
     "home.mission.subtitle.start":
       "Créer des produits durables à impact positif,",
     "home.mission.subtitle.end": "efficacement.",
-    "home.testimonials.title.start": "Retours",
-    "home.testimonials.title.end": "d'expérience",
     "home.contact.title.start": "Une",
     "home.contact.title.end": "question ?",
     "home.contact.subtitle.start": "Nous avons hâte d'en savoir plus sur",
