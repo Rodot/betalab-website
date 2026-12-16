@@ -2,7 +2,6 @@ export const BASE_URL = "https://betalab.fr/";
 
 export const translations = {
   en: {
-    "ui.contact-link": "https://tally.so/r/gDoMjP",
     "ui.contact-cta": "Contact us",
     "ui.contact-cta-sm": "Contact",
     "home.seo.title": "BetaLab.fr - From idea to product, efficiently.",
@@ -33,7 +32,6 @@ export const translations = {
   },
   //////////////////////////////////////////////////////////////////////////////
   fr: {
-    "ui.contact-link": "https://tally.so/r/gDoMjP",
     "ui.contact-cta": "Contactez-nous",
     "ui.contact-cta-sm": "Contact",
     "home.seo.title": "BetaLab.fr - De l'idée au produit, efficacement.",
