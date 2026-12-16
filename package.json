@@ -24,17 +24,16 @@
     "prepare": "simple-git-hooks"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.12",
-    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "@fontsource-variable/rubik": "^5.3.1",
     "@mdi/js": "^7.4.47",
-    "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.14",
-    "tailwindcss": "^4.3.5"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.7",
+    "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "eslint": "^10.17.0",
     "knip": "^6.56.0",
@@ -42,6 +41,7 @@
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "simple-git-hooks": "^2.14.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "simple-git-hooks": {
