@@ -24,10 +24,8 @@ export const translations = {
     "home.mission.title.end": "mission",
     "home.mission.subtitle.start": "Creating sustainable products",
     "home.mission.subtitle.end": "with no fluff",
-    "home.contact.title.start": "Have a",
-    "home.contact.title.end": "question?",
-    "home.contact.subtitle.start": "We are eager to learn more about",
-    "home.contact.subtitle.end": "your project",
+    "home.contact.title.start": "We're eager to talk about",
+    "home.contact.title.end": "your project",
   },
   //////////////////////////////////////////////////////////////////////////////
   fr: {
@@ -53,9 +51,7 @@ export const translations = {
     "home.mission.title.end": "mission",
     "home.mission.subtitle.start": "Créer des produits durables",
     "home.mission.subtitle.end": "sans chichis",
-    "home.contact.title.start": "Une",
-    "home.contact.title.end": "question ?",
-    "home.contact.subtitle.start": "Nous avons hâte d'en savoir plus sur",
-    "home.contact.subtitle.end": "votre projet",
+    "home.contact.title.start": "Nous avons hâte de parler de",
+    "home.contact.title.end": "votre projet",
   },
 };
