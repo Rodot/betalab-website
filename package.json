@@ -18,7 +18,8 @@
     "lint:check": "eslint .",
     "typecheck": "astro check && tsc --noEmit",
     "dead": "knip",
-    "quality": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck && pnpm run dead",
+    "quality": "pnpm run format && pnpm run lint && pnpm run typecheck && pnpm run dead",
+    "quality:check": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck && pnpm run dead",
     "prepare": "simple-git-hooks"
   },
   "dependencies": {
@@ -42,6 +43,6 @@
     "typescript": "^6.0.3"
   },
   "simple-git-hooks": {
-    "pre-commit": "pnpm run quality"
+    "pre-commit": "pnpm run quality:check || (echo '\n❌ Quality checks failed. Run 'pnpm run quality' to auto-fix, then commit again.' && exit 1)"
   }
 }
