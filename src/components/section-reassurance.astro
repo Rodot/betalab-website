@@ -16,21 +16,19 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
       />
     </div>
     <div class="w-full max-w-3xl">
-      {
-        tl("home.reassurance.list")?.map((feature) => (
-          <div class="flex items-center">
-            <div class="inline-block p-4">
-              <svg class="w-24 h-24 text-secondary" viewBox="0 0 24 24">
-                <path fill="currentColor" d={feature.icon} />
-              </svg>
-            </div>
-            <div>
-              <h3 class="font-title font-bold text-lg">{feature.title}</h3>
-              <p class="text-sm">{feature.subtitle}</p>
-            </div>
+      {tl("home.reassurance.list")?.map((feature) => (
+        <div class="flex items-center">
+          <div class="inline-block p-4">
+            <svg class="w-24 h-24 text-secondary" viewBox="0 0 24 24">
+              <path fill="currentColor" d={feature.icon} />
+            </svg>
           </div>
-        ))
-      }
+          <div>
+            <h3 class="font-title font-bold text-lg">{feature.title}</h3>
+            <p class="text-sm">{feature.subtitle}</p>
+          </div>
+        </div>
+      ))}
     </div>
   </div>
 </section>

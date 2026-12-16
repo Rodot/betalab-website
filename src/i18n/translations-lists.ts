@@ -1,36 +1,36 @@
-import imageGamebuino from "@/images/project-gamebuino.jpg";
-import imageDessintey from "@/images/project-dessintey.jpg";
-import imageScree from "@/images/project-scree.jpg";
-import imageVisioshape from "@/images/project-visioshape.jpg";
-import imageOptimizNetwork from "@/images/project-optimiz-network.jpg";
-import imageGrapp from "@/images/project-grapp.jpg";
-
 import {
-  mdiCodeBlockBraces,
   mdiChip,
-  mdiCog,
-  mdiRobot,
-  mdiGamepadVariant,
   mdiClipboardListOutline,
+  mdiCodeBlockBraces,
+  mdiCog,
   mdiEmoticonHappyOutline,
   mdiFastForward,
+  mdiGamepadVariant,
   mdiHandshake,
+  mdiRobot,
 } from "@mdi/js";
+import imageDessintey from "@/images/project-dessintey.jpg";
+import imageGamebuino from "@/images/project-gamebuino.jpg";
+import imageGrapp from "@/images/project-grapp.jpg";
+import imageOptimizNetwork from "@/images/project-optimiz-network.jpg";
+import imageScree from "@/images/project-scree.jpg";
 
-type TranslationListItem = {
+import imageVisioshape from "@/images/project-visioshape.jpg";
+
+interface TranslationListItem {
   title: string;
   subtitle: string;
   link: string;
   linkText: string;
   image: ImageMetadata;
   icon: string;
-};
+}
 
-type TranslationList = {
+interface TranslationList {
   [key: string]: {
     [key: string]: Partial<TranslationListItem>[];
   };
-};
+}
 
 ////////////////////////////////////////////////////////////////////////////////
 

@@ -2,12 +2,24 @@
   "name": "betalab-website",
   "type": "module",
   "version": "0.0.1",
+  "engines": {
+    "node": ">=22.12.0",
+    "pnpm": ">=10"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro check && astro build",
     "preview": "pnpm run build && astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint . --fix",
+    "lint:check": "eslint .",
+    "typecheck": "astro check && tsc --noEmit",
+    "dead": "knip",
+    "quality": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck && pnpm run dead",
+    "prepare": "simple-git-hooks"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
@@ -20,11 +32,16 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
+    "@antfu/eslint-config": "^10.0.0",
     "daisyui": "^5.8.3",
+    "eslint": "^10.17.0",
+    "knip": "^6.56.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "simple-git-hooks": "^2.14.0",
     "typescript": "^6.0.3"
   },
-  "engines": {
-    "node": ">=22.12.0",
-    "pnpm": ">=10"
+  "simple-git-hooks": {
+    "pre-commit": "pnpm run quality"
   }
 }

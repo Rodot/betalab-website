@@ -12,33 +12,31 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
     <span class="text-secondary">{t("home.projects.title.end")}</span>
   </h2>
   <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-    {
-      tl("home.projects.list")?.map((story) => (
-        <div class="bg-primary text-white p-4 rounded-lg shadow-lg">
-          <Image
-            width={768}
-            src={story.image!}
-            alt={story.title}
-            class="w-full h-40 object-cover rounded-lg mb-4"
-          />
-          <h3 class="font-title text-xl font-bold mb-2">{story.title}</h3>
-          <p class="mb-4">{story.subtitle}</p>
-          {story.linkText && (
-            <a
-              href={story.link}
-              hreflang={Astro.currentLocale}
-              class="text-secondary flex items-center"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span>{story.linkText}</span>
-              <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor">
-                <path d={mdiOpenInNew} />
-              </svg>
-            </a>
-          )}
-        </div>
-      ))
-    }
+    {tl("home.projects.list")?.map((story) => (
+      <div class="bg-primary text-white p-4 rounded-lg shadow-lg">
+        <Image
+          width={768}
+          src={story.image!}
+          alt={story.title}
+          class="w-full h-40 object-cover rounded-lg mb-4"
+        />
+        <h3 class="font-title text-xl font-bold mb-2">{story.title}</h3>
+        <p class="mb-4">{story.subtitle}</p>
+        {story.linkText && (
+          <a
+            href={story.link}
+            hreflang={Astro.currentLocale}
+            class="text-secondary flex items-center"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>{story.linkText}</span>
+            <svg class="w-4 h-4 ml-2" viewBox="0 0 24 24" fill="currentColor">
+              <path d={mdiOpenInNew} />
+            </svg>
+          </a>
+        )}
+      </div>
+    ))}
   </div>
 </section>

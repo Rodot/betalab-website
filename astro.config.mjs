@@ -1,7 +1,7 @@
-import { defineConfig } from "astro/config";
+import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
-import sitemap from "@astrojs/sitemap";
+import { defineConfig } from "astro/config";
 import { BASE_URL } from "./src/i18n/translations";
 
 // https://astro.build/config
