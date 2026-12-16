@@ -19,8 +19,8 @@
     "typecheck": "astro check && tsc --noEmit",
     "dead": "knip",
     "update-deps": "ncu -u --cooldown 7 --filter '/^(?!typescript$).*/' && ncu -u --cooldown 7 --target minor --filter typescript@6",
-    "quality": "pnpm run format && pnpm run lint && pnpm run typecheck && pnpm run dead",
-    "quality:check": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck && pnpm run dead",
+    "quality": "pnpm run format && pnpm run lint && pnpm run typecheck && pnpm run dead && pnpm run build",
+    "quality:check": "pnpm run format:check && pnpm run lint:check && pnpm run typecheck && pnpm run dead && pnpm run build",
     "prepare": "simple-git-hooks"
   },
   "dependencies": {
