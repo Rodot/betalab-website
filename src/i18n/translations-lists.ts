@@ -43,8 +43,6 @@ export const translationsLists: TranslationList = {
       {
         title: "Gamebuino",
         subtitle: "An open-source game console to learn programming",
-        link: "https://www.youtube.com/watch?v=Lnf3ajd_GPc",
-        linkText: "See the pitch",
         image: imageGamebuino,
       },
       {
@@ -57,8 +55,6 @@ export const translationsLists: TranslationList = {
         title: "Scree",
         subtitle:
           "A roguelike game for stress relief with a custom engine in C++",
-        link: "https://store.steampowered.com/app/2016900/Scree/?l=",
-        linkText: "See on Steam",
         image: imageScree,
       },
       {
@@ -164,8 +160,6 @@ export const translationsLists: TranslationList = {
       {
         title: "Gamebuino",
         subtitle: "Une console de jeu open-source pour apprendre à programmer",
-        link: "https://www.youtube.com/watch?v=Lnf3ajd_GPc",
-        linkText: "Voir le pitch",
         image: imageGamebuino,
       },
       {
@@ -177,8 +171,6 @@ export const translationsLists: TranslationList = {
       {
         title: "Scree",
         subtitle: "Un jeu roguelike pour se défouler avec moteur custom en C++",
-        link: "https://store.steampowered.com/app/2016900/Scree/?l=french",
-        linkText: "Voir sur Steam",
         image: imageScree,
       },
       {
