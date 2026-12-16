@@ -26,7 +26,7 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
       </h1>
       <div class="space-y-6">
         {tl("home.steps.list")?.map((step) => (
-          <div class="flex items-start items-center">
+          <div class="flex items-center">
             <span class="bg-secondary w-4 h-4 mr-4 shrink-0" />
             <div>
               <h2 class="text-2xl font-bold">{step.title}</h2>
