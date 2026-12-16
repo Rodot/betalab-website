@@ -22,7 +22,9 @@ const tl = useTranslationsList(Astro.currentLocale as "en");
     <div class="max-w-3xl">
       <h1 class="text-4xl font-title mb-8">
         {t("home.steps.title.start")}{" "}
-        <span class="text-secondary">{t("home.steps.title.end")}</span>
+        <span class="text-secondary whitespace-nowrap">
+          {t("home.steps.title.end")}
+        </span>
       </h1>
       <div class="space-y-6">
         {tl("home.steps.list")?.map((step) => (

@@ -9,11 +9,15 @@ const t = useTranslations(Astro.currentLocale as "en");
 >
   <h2 class="text-4xl font-title mb-6 px-6">
     {t("home.contact.title.start")}{" "}
-    <span class="text-secondary">{t("home.contact.title.end")}</span>
+    <span class="text-secondary whitespace-nowrap">
+      {t("home.contact.title.end")}
+    </span>
   </h2>
   <p class="text-xl font-title mb-16 text-center px-6">
     {t("home.contact.subtitle.start")}{" "}
-    <span class="text-secondary">{t("home.contact.subtitle.end")}</span>
+    <span class="text-secondary whitespace-nowrap">
+      {t("home.contact.subtitle.end")}
+    </span>
   </p>
   <iframe
     src="https://tally.so/embed/gDoMjP?hideTitle=1&transparentBackground=1&dynamicHeight=1"

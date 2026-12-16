@@ -7,11 +7,15 @@ const t = useTranslations(Astro.currentLocale as "en");
   <div class="text-center">
     <h2 class="text-4xl font-title mb-4">
       {t("home.mission.title.start")}{" "}
-      <span class="text-secondary">{t("home.mission.title.end")}</span>
+      <span class="text-secondary whitespace-nowrap">
+        {t("home.mission.title.end")}
+      </span>
     </h2>
     <p class="text-xl font-title">
       {t("home.mission.subtitle.start")}{" "}
-      <span class="text-secondary">{t("home.mission.subtitle.end")}</span>
+      <span class="text-secondary whitespace-nowrap">
+        {t("home.mission.subtitle.end")}
+      </span>
     </p>
   </div>
 </section>
